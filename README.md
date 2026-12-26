@@ -24,3 +24,7 @@ These are demo projects, not client work.
 - [Telegram Order Bot Demo](https://github.com/erfan-hosseini-04/telegram-order-bot-demo) — Python and SQLite order flow with admin reports.
 - [Responsive Landing Page Demo](https://github.com/erfan-hosseini-04/landing-page-demo-en) — Demo (not client work): responsive landing page with lead form built with HTML, CSS, and JavaScript.
 - [QA Report Demo](https://github.com/erfan-hosseini-04/qa-report-demo) — Demo (not client work): QA testing report and bug-report template with a sample manual testing report.
+
+- [Live Demo Bot](https://github.com/erfan-hosseini-04/live-demo-bot) — **Try the live demo bot:** https://t.me/erfan_bot_demo_bot — storefront, support & lead capture demo. This is a demo project, not client work.
+
+[![Live demo bot GIF](https://raw.githubusercontent.com/erfan-hosseini-04/live-demo-bot/main/demo.gif)](https://t.me/erfan_bot_demo_bot)
